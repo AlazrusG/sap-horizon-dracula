@@ -1,6 +1,6 @@
-# Dracula for [SAP Horizon]([https://foobar.com](https://www.sap.com/design-system/fiori-design-android/v25-4/foundations/horizon-theme)
+# Dracula for [SAP Horizon](https://www.sap.com/design-system/fiori-design-android/v25-4/foundations/horizon-theme)
 
-> A dark theme for the [SAP Horizon Theme]([https://foobar.com](https://www.sap.com/design-system/fiori-design-android/v25-4/foundations/horizon-theme)).
+> A dark theme for the [SAP Horizon Theme](https://www.sap.com/design-system/fiori-design-android/v25-4/foundations/horizon-theme).
 
 ![Screenshot](./screenshot.png)
 
