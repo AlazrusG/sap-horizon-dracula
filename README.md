@@ -1,12 +1,23 @@
-# Dracula for [Foobar](https://foobar.com)
+# Dracula for [SAP Horizon]([https://foobar.com](https://www.sap.com/design-system/fiori-design-android/v25-4/foundations/horizon-theme)
 
-> A dark theme for [Foobar](https://foobar.com).
+> A dark theme for the [SAP Horizon Theme]([https://foobar.com](https://www.sap.com/design-system/fiori-design-android/v25-4/foundations/horizon-theme)).
 
 ![Screenshot](./screenshot.png)
 
 ## Install
 
-All instructions can be found at [draculatheme.com/foobar](https://draculatheme.com/foobar).
+### SAP Gui (Windows)
+
+https://help.sap.com/docs/sap_gui_for_windows/dfad9ecd79db404eba46fdd709013a78/3f5184e38e7f4442b737eb81c315ecf2.html?ai=true#creation-and-export-of-a-theme-for-sap-gui-for-windows
+
+### Fiori
+
+In a SAP/S4 system, this theme can be uploaded to Fiori using the SAP UI Theme Designer.
+From the SAP GUI:
+- Enter transaction code `UI5/THEME_DESIGNER`
+- Select "Import Theme"
+- Upload the archive file containing the Base\baseLib\horizon-dracula folder
+- Save and Build the theme to use it in the Web UI
 
 ## Team
 
